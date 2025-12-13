@@ -18,7 +18,7 @@ function Passwordsetting() {
                 if (res.data.status) {
                     Swal.fire({
                         text: "password update...",
-                        icon: "success"
+                        icon: "success" 
                     });
                 }
                 else {

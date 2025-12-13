@@ -1,6 +1,5 @@
 import React from 'react'
 import Navbar from '../../pages/Navbar'
-
 import Passwordsetting from './Passwordsetting'
 import Footer from '../../pages/Footer'
 import Sidebar from './Sidebar'
